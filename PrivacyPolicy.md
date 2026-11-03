@@ -9,7 +9,7 @@ This policy describes how Bright Steps handles information. Bright Steps is a le
 
 We do not ask for a name, email address, or account. We do not collect personal information from children, and we do not sell information or show ads.
 
-## Information stored on the device
+### Information stored on the device
 
 The app saves learning progress on the device. That includes questions seen, answers, accuracy, and streaks, plus whether spoken prompts are muted. This information stays on the device and is not sent to us.
 
@@ -17,7 +17,7 @@ Spoken prompts are played on the device. We do not record a child's voice.
 
 The optional web demo stores the same kind of progress in the browser on that device.
 
-## Contact
+### Contact
 
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
@@ -31,7 +31,7 @@ This policy describes how Draft The Draft handles information. Draft The Draft i
 
 We do not ask for an email address or an account. We do not sell information or show ads.
 
-## Information stored on the device
+### Information stored on the device
 
 Drafts are saved on the device. That includes the players picked, when each pick was saved, and an optional nickname for a draft. This information stays on the device and is not sent to us.
 
@@ -39,7 +39,7 @@ On the web board, drafts stay in the browser on that device. On iPhone and iPad,
 
 A finished board can be shared as a link. The link contains the picks and the date the board was last saved, and it leaves the device only when you copy or share it.
 
-## Contact
+### Contact
 
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
@@ -53,7 +53,7 @@ This policy describes how Out of Rotation handles information. Out of Rotation i
 
 We do not ask for an email address or an account. We do not sell information or show ads.
 
-## Information stored on the device
+### Information stored on the device
 
 Matches, saved teams, and match settings stay on the device. That includes team names, player names, jersey numbers, scores, lineups, and substitutions. This information is not sent to us.
 
@@ -61,7 +61,7 @@ A finished match can be shared as text. The text contains the team names and the
 
 A team roster can be shared as a link. The link contains the team name and each player’s jersey number and name, and it leaves the device only when you copy or share it. Opening that link on another device can save the roster there.
 
-## Contact
+### Contact
 
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
@@ -74,16 +74,15 @@ This policy describes how Holiday Arcade handles information. Holiday Arcade is 
 
 We do not ask for an email address or an account. We do not sell information or show ads.
 
-## Information stored on the device
+### Information stored on the device
 
 High scores are the only thing saved to the device. No names, emails or any personal information is saved or asked for by the app.
 
-## Contact
+### Contact
 
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 Effective date: October 23, 2026
-
 
 
 
@@ -93,11 +92,11 @@ This policy describes how GroceryJen handles information. GroceryJen is an app f
 
 We do not ask for an email address or an account. We do not sell information or show ads.
 
-## Information stored on the device
+### Information stored on the device
 
 The last date/time you added a product or meal to your cart. No names, emails or any personal information is saved or asked for by the app.
 
-## Contact
+### Contact
 
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
