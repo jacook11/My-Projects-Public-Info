@@ -43,4 +43,11 @@ GroceryJen is an app I made for my wife. It helps her add grocery items/meals to
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 
+## Receipts
+
+Receipts is an app that looks at historical league data to show interesting facts and trends. 
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+
 [Privacy Policy](PrivacyPolicy.md)
