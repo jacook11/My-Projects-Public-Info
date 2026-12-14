@@ -29,6 +29,13 @@ Holiday Arcade is an app for kids to have fun. It allows them to sort toys, feed
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 
+## Too Hot Potato
+
+Too Hot Potato is an app for family and friends to have fun. Users must be on the same WIFI as they pass around a hot potato from one phone to the next. Simply throw the potato from one phone screen to another.
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+
 ## GroceryJen
 
 GroceryJen is an app I made for my wife. It helps her add grocery items/meals to her wal-mart cart. It makes creating a grocery pick-up order easier and faster.
