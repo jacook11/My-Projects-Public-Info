@@ -86,6 +86,24 @@ Effective date: October 23, 2026
 
 
 
+## Too Hot Potato
+
+This policy describes how Too Hot Potato handles information. Too Hot Potato is a fun kids app for iPhone and iPad.
+
+We do not ask for an email address or an account. We do not sell information or show ads.
+
+### Information stored on the device
+
+No names, emails or any personal information is saved or asked for by the app.
+
+### Contact
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+Effective date: November 30th, 2026
+
+
+
 ## GroceryJen
 
 This policy describes how GroceryJen handles information. GroceryJen is an app for iPhone and iPad that helps add grocery items to your wal-mart cart.
