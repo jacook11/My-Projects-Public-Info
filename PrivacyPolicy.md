@@ -121,7 +121,6 @@ Thank you
 Effective date: November 1st, 2026
 
 
-
 ## Receipts
 
 This policy describes how Receipts handles information. Receipts is an app for iPhone and iPad that helps you look at historical league data to show interesting facts and trends. 
@@ -137,3 +136,21 @@ No names, emails or any personal information is saved or asked for by the app.
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 Effective date: December 1st, 2026
+
+
+
+## PrivateScale
+
+This policy describes how PrivateScale handles information. PrivateScale is an app for iPhone and iPad that records your weight either manually or from a bluetooth scale.. 
+
+We do not ask for an email address or an account. We do not sell information or show ads.
+
+### Information stored on the device
+
+No names, emails or any personal information is saved or asked for by the app.
+
+### Contact
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+Effective date: December 18st, 2026
