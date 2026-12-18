@@ -50,4 +50,11 @@ Receipts is an app that looks at historical league data to show interesting fact
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 
+## PrivateScale
+
+PrivateScale is a privacy focused scale that also has a fun sports twist. 
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+
 [Privacy Policy](PrivacyPolicy.md)
