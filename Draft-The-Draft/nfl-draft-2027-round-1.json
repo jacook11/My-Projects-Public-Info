@@ -21,10 +21,10 @@
       },
       "player": {
         "id": "",
-        "firstName": "",
-        "lastName": "",
-        "position": "",
-        "college": ""
+        "firstName": "Jeremiah",
+        "lastName": "Smith",
+        "position": "WR",
+        "college": "Ohio State"
       }
     },
     {
