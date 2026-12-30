@@ -154,3 +154,32 @@ No names, emails or any personal information is saved or asked for by the app.
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 Effective date: December 18st, 2026
+
+
+
+## Ready To Pair
+
+This policy describes how Ready To Pair handles information. Ready To Pair is an app for iPhone and iPad that records data from your Bluetooth scale.
+
+We do not ask for a name, email address, or account. We do not collect your information, sell information, track you, or show ads.
+
+### Information stored on the device
+
+The app uses Bluetooth to find and connect to your scale. It saves the data your scale sends, along with the time it was received and the scale's name and identifier. This data can include your weight and other measurements your scale reports. The app also saves your settings and remembers the last scale you connected to.
+
+This information stays on your device and is not sent to us. Scale logs are excluded from iCloud backups.
+
+### Sharing
+
+Logs leave your device only when you choose to export or share them. Anyone you share them with can see the information they contain.
+
+### Deleting your information
+
+You can delete all saved logs with the Clear Logs button in the app. The app also deletes the oldest logs automatically once they pass the storage limit in Settings. You can remove a remembered scale with Forget Scale in Settings. Deleting the app removes everything it stored on your device.
+
+### Contact
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+
+Effective date: December 30, 2026
