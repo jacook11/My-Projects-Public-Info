@@ -57,4 +57,11 @@ PrivateScale is a privacy focused scale that also has a fun sports twist.
 For more information or to contact us with questions please email us at App_Submissions@hotmail.com
 Thank you
 
+## Ready To Pair
+
+Ready To Pair is an app for iPhone and iPad that connects to your Bluetooth scale, shows your weight, and saves the data your scale sends during each weigh-in. You can inspect that data and export it as JSON or CSV. Your logs stay on your device unless you choose to export them.
+
+For more information or to contact us with questions please email us at App_Submissions@hotmail.com
+Thank you
+
 [Privacy Policy](PrivacyPolicy.md)
